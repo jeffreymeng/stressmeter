@@ -195,6 +195,7 @@
         //console.log(qNumber);
         if (qNumber === 5) {
             endQuiz();
+            return;
         }
         changeQuestion(qNumber, path);
     };
